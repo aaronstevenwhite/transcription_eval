@@ -1,0 +1,10 @@
+[release]
+repository = "aaronstevenwhite/transcription_eval"
+branch = "main"
+publisher = "did:plc:34mbm5v3umztwvvgnttvcz6e"
+handle = "aaronstevenwhite.io"
+version = "0.1.0"
+exact_members = true
+workspace = "transcription_eval"
+display_name = "Noisy-channel transcription evaluation"
+description = "QVR packages for fitting transcription channels and reporting error rates, with speech recognition studies."

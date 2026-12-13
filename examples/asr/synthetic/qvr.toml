@@ -1,0 +1,12 @@
+[package]
+name = "asr_example"
+version = "0.1.0"
+quivers = ">=0.88.0"
+modules = [
+    "asr_example.ambiguous_reading",
+    "asr_example.checks",
+    "asr_example.substitutions",
+]
+
+[dependencies]
+transcription_eval = { path = "../../../packages/transcription_eval" }

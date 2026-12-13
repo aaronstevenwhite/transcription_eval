@@ -1,0 +1,22 @@
+[package]
+name = "asr_simulations"
+version = "0.1.0"
+quivers = ">=0.88.0"
+modules = [
+    "asr_simulations.configuration",
+    "asr_simulations.conventions",
+    "asr_simulations.identification",
+    "asr_simulations.limits",
+    "asr_simulations.misspecification",
+    "asr_simulations.objectives",
+    "asr_simulations.recovery",
+]
+
+[dependencies]
+transcription_eval = { version = "0.1.0", package = "@did:plc:34mbm5v3umztwvvgnttvcz6e/transcription_eval" }
+
+[data]
+messages = { path = "data/messages.json" }
+messages_high = { path = "data/messages_high.json" }
+recordings = { path = "data/recordings.json" }
+vocabulary_even = { path = "data/vocabulary_even.tsv" }

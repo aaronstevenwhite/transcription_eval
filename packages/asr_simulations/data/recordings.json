@@ -1,0 +1,194 @@
+[
+ {
+  "recognized": "ba",
+  "reference": "ba"
+ },
+ {
+  "recognized": "bá",
+  "reference": "bá"
+ },
+ {
+  "recognized": "ci",
+  "reference": "ci"
+ },
+ {
+  "recognized": "c",
+  "reference": "cí"
+ },
+ {
+  "recognized": "ci",
+  "reference": "baci"
+ },
+ {
+  "recognized": "ciba",
+  "reference": "ciba"
+ },
+ {
+  "recognized": "bací",
+  "reference": "bací"
+ },
+ {
+  "recognized": "a",
+  "reference": "bába"
+ },
+ {
+  "recognized": "cici",
+  "reference": "cíci"
+ },
+ {
+  "recognized": "ci",
+  "reference": "icí"
+ },
+ {
+  "recognized": "baci",
+  "reference": "ba#ci"
+ },
+ {
+  "recognized": "#ci",
+  "reference": "bá#ci"
+ },
+ {
+  "recognized": "ci#ba",
+  "reference": "ci#ba"
+ },
+ {
+  "recognized": "cib",
+  "reference": "cí#bá"
+ },
+ {
+  "recognized": "aciba",
+  "reference": "baci#ba"
+ },
+ {
+  "recognized": "baciba",
+  "reference": "ba#ciba"
+ },
+ {
+  "recognized": "abi",
+  "reference": "abi"
+ },
+ {
+  "recognized": "b",
+  "reference": "ábí"
+ },
+ {
+  "recognized": "baba",
+  "reference": "caba"
+ },
+ {
+  "recognized": "ciba",
+  "reference": "cíba"
+ },
+ {
+  "recognized": "#ca",
+  "reference": "bi#ca"
+ },
+ {
+  "recognized": "#c",
+  "reference": "bí#cá"
+ },
+ {
+  "recognized": "aci",
+  "reference": "aci"
+ },
+ {
+  "recognized": "ci",
+  "reference": "áci"
+ },
+ {
+  "recognized": "bab",
+  "reference": "ba#bá"
+ },
+ {
+  "recognized": "ci#ba",
+  "reference": "ci#cí"
+ },
+ {
+  "recognized": "ba",
+  "reference": "bica"
+ },
+ {
+  "recognized": "baba",
+  "reference": "bíca"
+ },
+ {
+  "recognized": "baa",
+  "reference": "cabi#a"
+ },
+ {
+  "recognized": "ci#bi",
+  "reference": "cá#bi"
+ },
+ {
+  "recognized": "b#ca",
+  "reference": "ib#ca"
+ },
+ {
+  "recognized": "ba#b",
+  "reference": "ba#ib"
+ },
+ {
+  "recognized": "cibai",
+  "reference": "cí#ba#ci"
+ },
+ {
+  "recognized": "#ba",
+  "reference": "a#ba"
+ },
+ {
+  "recognized": "c",
+  "reference": "í#ci"
+ },
+ {
+  "recognized": "bb",
+  "reference": "baba"
+ },
+ {
+  "recognized": "ci",
+  "reference": "cici"
+ },
+ {
+  "recognized": "íá",
+  "reference": "bábá"
+ },
+ {
+  "recognized": "ci",
+  "reference": "cící"
+ },
+ {
+  "recognized": "baá",
+  "reference": "bacá"
+ },
+ {
+  "recognized": "ci",
+  "reference": "ab#ic"
+ },
+ {
+  "recognized": "ba",
+  "reference": "ica"
+ },
+ {
+  "recognized": "c",
+  "reference": "ícá"
+ },
+ {
+  "recognized": "bac",
+  "reference": "bac"
+ },
+ {
+  "recognized": "cic",
+  "reference": "cib"
+ },
+ {
+  "recognized": "i#a",
+  "reference": "bá#ca"
+ },
+ {
+  "recognized": "i#ci",
+  "reference": "ci#bí"
+ },
+ {
+  "recognized": "ba#ci",
+  "reference": "aba#ci"
+ }
+]

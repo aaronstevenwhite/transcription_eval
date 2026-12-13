@@ -1,0 +1,5 @@
+[workspace]
+members = [
+    "packages/transcription_eval",
+    "packages/asr_simulations",
+]

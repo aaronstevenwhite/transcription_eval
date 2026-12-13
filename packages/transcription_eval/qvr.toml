@@ -1,0 +1,24 @@
+[package]
+name = "transcription_eval"
+version = "0.1.0"
+quivers = ">=0.88.0"
+modules = [
+    "transcription_eval.diagnostics",
+    "transcription_eval.example_study",
+    "transcription_eval.machines",
+    "transcription_eval.measures",
+    "transcription_eval.paired_diagnostic",
+    "transcription_eval.preference",
+    "transcription_eval.recognizer",
+    "transcription_eval.references",
+    "transcription_eval.study_contract",
+]
+
+[holes]
+StudyData = { default = "transcription_eval.example_study" }
+
+[data]
+recordings = { path = "data/recordings.json" }
+spelling = { path = "data/spelling.tsv" }
+vocabulary = { path = "data/vocabulary.tsv" }
+message_units = { path = "data/message_units.tsv" }
