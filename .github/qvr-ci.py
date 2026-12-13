@@ -191,15 +191,9 @@ def source(cfg: dict) -> None:
         ".pytest_cache",
     )
 
-    def ignore(directory: str, names: list[str]) -> set[str]:
-        ignored = ignore_generated(directory, names)
-        if Path(directory) == ROOT / "examples" / "asr" / "sesscv":
-            ignored.add("data")
-        return ignored
-
     with TemporaryDirectory(prefix="transcription-workspace-source-") as tmp:
         repo = Path(tmp) / "source"
-        shutil.copytree(ROOT, repo, ignore=ignore)
+        shutil.copytree(ROOT, repo, ignore=ignore_generated)
         paths = {member["name"]: repo / member["path"] for member in members}
         for member in members:
             directory = paths[member["name"]]
@@ -214,13 +208,12 @@ def source(cfg: dict) -> None:
             path.write_text(tomlkit.dumps(document), encoding="utf-8")
 
         worked = repo / "examples" / "asr" / "synthetic"
-        sesscv = repo / "examples" / "asr" / "sesscv" / "asr_sesscv.qvr.md"
         env = {**os.environ, "GIT_ALLOW_PROTOCOL": "", "GIT_TERMINAL_PROMPT": "0"}
         run("qvr", "lock", "--workspace", cwd=repo, env=env)
         run("qvr", "build", "--workspace", "--offline", cwd=repo, env=env)
         run("qvr", "lock", cwd=worked, env=env)
         run("qvr", "build", "--offline", cwd=worked, env=env)
-        literate_paths = [*paths.values(), worked, sesscv]
+        literate_paths = [*paths.values(), worked]
         run("qvr", "test", "--no-cache", *map(str, literate_paths), cwd=repo, env=env)
         check_raw_example(repo, env)
 

@@ -2,7 +2,6 @@ handoff/logs/
 __pycache__/
 .qvr/
 .DS_Store
-/examples/asr/sesscv/data/
 qvr.lock
 qvr.experiments.lock
 .venv/

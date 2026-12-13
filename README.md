@@ -22,10 +22,9 @@ compare those fits with known generating values.
 
 ## Run an analysis
 
-The [ASR examples](examples/asr/README.md) include a synthetic study with
-48 recordings and a fold of the sesscv evaluation with 3,472 nonempty
-references. We summarize posterior draws from the synthetic fit and report
-pooled word and character error rates for sesscv.
+The [ASR examples](examples/asr/README.md) include a study with 48
+synthetic recordings. We use it to compare raw and implied error rates
+and summarize posterior draws from the fitted perception component.
 
 ## Install and test
 

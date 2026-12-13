@@ -12,8 +12,7 @@ publication commands. To check the packages before their registry
 records exist, the source job rewrites the registry dependency to its
 local counterpart in a temporary copy. It builds the copied workspace
 offline, runs the literate tests, and checks the raw score of a
-synthetic transcription pair. The private sesscv data are absent from
-this check.
+synthetic transcription pair.
 
 ```sh
 python .github/qvr-ci.py source

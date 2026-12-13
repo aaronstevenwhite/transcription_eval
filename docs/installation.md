@@ -20,5 +20,5 @@ with local dependencies and runs the literate tests. Once the registry
 versions exist, `qvr lock --workspace` resolves both members and
 `qvr build --workspace` builds them against their locks.
 
-See the [ASR examples](../examples/asr/README.md) for a worked fit and
-the raw rates on sesscv.
+The [ASR examples](../examples/asr/README.md) give the worked fit and
+the simulation designs.
